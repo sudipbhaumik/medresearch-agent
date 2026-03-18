@@ -13,3 +13,5 @@ logs/
 .pytest_cache/
 htmlcov/
 .coverage
+CLAUDE.md
+claude_instructions/
